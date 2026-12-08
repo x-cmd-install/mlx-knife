@@ -37,7 +37,7 @@ Total: **49,176** lines of code across **241** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 154 · **Forks**: 10 · **Open issues**: 80 · **Contributors**: 3
+- **Stars**: 155 · **Forks**: 10 · **Open issues**: 80 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **49,176** lines of code across **241** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-07 | 3 | 0 | 0 | 5 | 10 | 38 |
-| last180d | 2026-06-09 | 4 | 0 | 0 | 14 | 14 | 127 |
-| 360d | 2025-12-11 | 9 | 0 | 0 | 21 | 18 | 173 |
-| last720d | 2024-12-16 | 31 | 1 | 0 | 56 | 24 | 221 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-09 | 2 | 0 | 0 | 5 | 10 | 38 |
+| last180d | 2026-06-11 | 4 | 0 | 0 | 13 | 14 | 127 |
+| 360d | 2025-12-13 | 9 | 0 | 0 | 21 | 18 | 173 |
+| last720d | 2024-12-18 | 31 | 1 | 0 | 56 | 24 | 221 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for mlx-knife lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:42:32Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:04:30Z._
