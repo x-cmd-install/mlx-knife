@@ -47,12 +47,12 @@ Total: **49,176** lines of code across **241** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-16 | 1 | 0 | 0 | 2 | 7 | 11 |
-| last180d | 2026-06-18 | 4 | 0 | 0 | 12 | 14 | 118 |
-| 360d | 2025-12-20 | 8 | 0 | 0 | 19 | 17 | 172 |
-| last720d | 2024-12-25 | 31 | 1 | 0 | 56 | 24 | 221 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-17 | 1 | 0 | 0 | 1 | 7 | 11 |
+| last180d | 2026-06-19 | 4 | 0 | 0 | 12 | 14 | 118 |
+| 360d | 2025-12-21 | 8 | 0 | 0 | 19 | 17 | 172 |
+| last720d | 2024-12-26 | 31 | 1 | 0 | 56 | 24 | 221 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for mlx-knife lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:43:10Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:21:04Z._
